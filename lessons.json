@@ -1,0 +1,81 @@
+{
+  "lessons": [
+    {
+      "topic": "python",
+      "title": "Python Fundamentals",
+      "summary": "Learn the building blocks of Python: values, collections, functions, and loops.",
+      "cards": [
+        {
+          "front": "What is a variable?",
+          "back": "A name that refers to a value. Python creates the name when you assign to it, for example: score = 10."
+        },
+        {
+          "front": "What is a list?",
+          "back": "An ordered, mutable collection written with square brackets, such as [\"red\", \"blue\"]."
+        },
+        {
+          "front": "What does a function do?",
+          "back": "It packages reusable instructions. Define one with def and call it by writing its name followed by parentheses."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which collection is ordered and mutable?",
+          "options": ["Tuple", "List", "String", "Set"],
+          "answer": 2
+        },
+        {
+          "prompt": "Which keyword defines a function?",
+          "options": ["func", "function", "def", "lambda"],
+          "answer": 3
+        },
+        {
+          "prompt": "What is the result of 3 * 2?",
+          "options": ["5", "6", "8", "32"],
+          "answer": 2
+        },
+        {
+          "prompt": "Which loop is commonly used to iterate over each item in a collection?",
+          "options": ["for", "repeat", "each", "iterate"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "topic": "study-skills",
+      "title": "Study Skills",
+      "summary": "Build a sustainable study habit with retrieval practice, spacing, and focused sessions.",
+      "cards": [
+        {
+          "front": "What is retrieval practice?",
+          "back": "Trying to recall information from memory instead of only rereading it."
+        },
+        {
+          "front": "What is spaced practice?",
+          "back": "Reviewing material across multiple sessions with time between them."
+        },
+        {
+          "front": "What is a focused study session?",
+          "back": "A set period with one clear goal, few distractions, and a short review at the end."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which method asks you to recall an answer before checking it?",
+          "options": ["Retrieval practice", "Highlighting", "Multitasking", "Skimming"],
+          "answer": 1
+        },
+        {
+          "prompt": "What does spacing mean?",
+          "options": ["Studying only on weekends", "Leaving time between reviews", "Reading faster", "Using larger notes"],
+          "answer": 2
+        },
+        {
+          "prompt": "What should a focused session have?",
+          "options": ["Many unrelated goals", "No time limit", "One clear goal", "Constant notifications"],
+          "answer": 3
+        }
+      ]
+    }
+  ]
+}

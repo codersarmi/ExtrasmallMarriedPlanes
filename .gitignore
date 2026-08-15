@@ -1,0 +1,4 @@
+.learning_progress.json
+__pycache__/
+*.py[cod]
+.pytest_cache/
